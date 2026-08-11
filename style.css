@@ -1,4 +1,29 @@
-body {
-    font-family: "Roboto", sans-serif;
-    <h1>test</h1>
+.header {
+    background-color: red;
+    min-height: 150px;
+}
+
+.hero {
+    background-color: orange;
+    min-height: 150px;
+}
+
+.info {
+    background-color: yellow;
+    min-height: 150px;
+}
+
+.quote {
+    background-color: aliceblue;
+    min-height: 130px;
+}
+
+.cta {
+    background-color: blue;
+    min-height: 150px;
+}
+
+.footer {
+    background-color: black;
+    min-height: 150px;
 }
