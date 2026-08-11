@@ -15,7 +15,7 @@
 
 .quote {
     background-color: aliceblue;
-    min-height: 130px;
+    min-height: 150px;
 }
 
 .cta {
@@ -24,6 +24,6 @@
 }
 
 .footer {
-    background-color: black;
+    background-color: green;
     min-height: 150px;
 }
